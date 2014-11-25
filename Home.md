@@ -1,1 +1,40 @@
-Welcome to the company wiki!
+# Welcome to Barricade!
+
+Well you've made it this far! Here you can find a bunch of things related to our company and the things we find interesting to read.
+
+## Philosophy
+
+We strive to make our customers happy and this is achieved by our thoroughness and attention to detail and not our arrogance. 
+
+Every time we simplify a part of our infrastructure and remove complex solutions, we have a sunsetting-party. 
+
+We are accountable to one another and discuss about issues as they arise. We do not let issues stew and sit until they become unmanageable. 
+
+We give our opinions based on facts. Constructively arguing is strongly encouraged.
+
+## UX and UI
+
+- [Boxes and Arrows](http://boxesandarrows.com/)
+- [UXPin](http://www.uxpin.com/)
+- [The ultimate guide to A/B Testing](http://www.smashingmagazine.com/2010/06/24/the-ultimate-guide-to-a-b-testing/)
+- [How to choose the right UX metrics for your product](https://www.gv.com/lib/how-to-choose-the-right-ux-metrics-for-your-product)
+
+## Security and Data Science
+
+- [A modern guide to getting started with Data Science and Python](http://twiecki.github.io/blog/2014/11/18/python-for-data-science/)
+- [General Security Papers](http://covert.io)
+- [Intrusion Detection Science Papers](http://www.covert.io/#intrusion-detection)
+- [Probabilistic programming and Bayesian methods for hackers](http://nbviewer.ipython.org/github/CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers/blob/master/Chapter1_Introduction/Chapter1_Introduction.ipynb)
+- [HackerNews for Data](http://www.datatau.com/)
+
+## Real-Time Processing
+
+- [Kafka and Storm Real-Time Processing](http://www.slideshare.net/gschmutz/kafka-andstromeventprocessinginrealtime)
+- [Integrating Kafka and Storm: Example with Vagrant](http://www.michael-noll.com/blog/2014/05/27/kafka-storm-integration-example-tutorial/)
+- We truly recommend reading the [Storm blueprints](https://www.packtpub.com/big-data-and-business-intelligence/storm-blueprints-patterns-distributed-real-time-computation) book.
+
+## Architecture
+
+- [Architecture Overview](https://drive.google.com/drive/u/0/#folders/0BzRzL2dHChKNcUxvZmdaUXdkRlU/0BzRzL2dHChKNOUl3bjQ0bFM1bWc)
+- [Agent Architecture]()
+- [Frontend Architecture]()

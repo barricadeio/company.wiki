@@ -20,6 +20,7 @@ We help and encourage each other.
 
 ## UX and UI
 
+- [Hackernews for UI](http://researchers.io/)
 - [Boxes and Arrows](http://boxesandarrows.com/)
 - [UXPin](http://www.uxpin.com/)
 - [The ultimate guide to A/B Testing](http://www.smashingmagazine.com/2010/06/24/the-ultimate-guide-to-a-b-testing/)

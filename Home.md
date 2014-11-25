@@ -32,7 +32,7 @@ We help and encourage each other.
 - [General Security Papers](http://covert.io)
 - [Intrusion Detection Science Papers](http://www.covert.io/#intrusion-detection)
 - [Probabilistic programming and Bayesian methods for hackers](http://nbviewer.ipython.org/github/CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers/blob/master/Chapter1_Introduction/Chapter1_Introduction.ipynb)
-- [HackerNews for Data](http://www.datatau.com/)
+- [Hackernews for Data](http://www.datatau.com/)
 
 ## Real-Time Processing
 

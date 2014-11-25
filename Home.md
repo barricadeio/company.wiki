@@ -2,6 +2,10 @@
 
 Well you've made it this far! Here you can find a bunch of things related to our company and the things we find interesting to read.
 
+## Mission
+
+**Our vision is to democratise security through simplicity.**
+
 ## Philosophy
 
 We strive to make our customers happy and this is achieved by our thoroughness and attention to detail and not our arrogance. 
@@ -11,6 +15,8 @@ Every time we simplify a part of our infrastructure and remove complex solutions
 We are accountable to one another and discuss about issues as they arise. We do not let issues stew and sit until they become unmanageable. 
 
 We give our opinions based on facts. Constructively arguing is strongly encouraged.
+
+We help and encourage each other. 
 
 ## UX and UI
 

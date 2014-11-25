@@ -8,7 +8,7 @@ Well you've made it this far! Here you can find a bunch of things related to our
 
 ## Philosophy
 
-We strive to make our customers happy and this is achieved by our thoroughness and attention to detail and not our arrogance. 
+We strive to make our customers delighted with our product and this is achieved by our thoroughness,  attention to detail and not arrogance. 
 
 Every time we simplify a part of our infrastructure and remove complex solutions, we have a sunsetting-party. 
 

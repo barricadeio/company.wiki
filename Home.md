@@ -18,6 +18,8 @@ We give our opinions based on facts. Constructively arguing is strongly encourag
 
 We help and encourage each other. 
 
+We measure, we analyse, we discuss, and we act.
+
 ## UX and UI
 
 - [Hackernews for UI](http://researchers.io/)

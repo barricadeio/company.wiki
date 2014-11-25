@@ -4,7 +4,7 @@ Well you've made it this far! Here you can find a bunch of things related to our
 
 ## Mission
 
-**Our vision is to democratise security through simplicity.**
+***Our mission is to democratise security through simplicity.***
 
 ## Philosophy
 

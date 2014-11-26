@@ -48,3 +48,9 @@ We measure, we analyse, we discuss, and we act.
 - [Architecture Overview](https://drive.google.com/drive/u/0/#folders/0BzRzL2dHChKNcUxvZmdaUXdkRlU/0BzRzL2dHChKNOUl3bjQ0bFM1bWc)
 - [Agent Architecture]()
 - [Frontend Architecture]()
+
+## The SaaS Business
+
+- [Boosting MRR: Annual vs Monthly Subscriptions in your SaaS pricing Strategy](http://www.priceintelligently.com/blog/bid/194370/Boosting-MRR-Annual-Vs-Monthly-Subscriptions-in-Your-SaaS-Pricing-Strategy)
+- [Pricing SaaS Without Complexity: The First Steps to Simplifying Your Pricing Strategy](http://www.priceintelligently.com/blog/bid/184924/Pricing-SaaS-Without-Complexity-The-First-Steps-to-Simplifying-Your-Pricing-Strategy)
+- [Price Optimization Models](http://www.bain.com/publications/articles/management-tools-price-optimization-models.aspx)

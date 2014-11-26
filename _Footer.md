@@ -1,1 +1,1 @@
-![](http://barricade.io/assets/images/logo_text_grey.png)
+![](http://barricade.io/assets/images/logo_text_grey.png =750x502)

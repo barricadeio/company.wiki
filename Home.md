@@ -27,6 +27,7 @@ We measure, we analyse, we discuss, and we act.
 - [UXPin](http://www.uxpin.com/)
 - [The ultimate guide to A/B Testing](http://www.smashingmagazine.com/2010/06/24/the-ultimate-guide-to-a-b-testing/)
 - [How to choose the right UX metrics for your product](https://www.gv.com/lib/how-to-choose-the-right-ux-metrics-for-your-product)
+- [7 Rules for creating gorgeous UI] (https://medium.com/@erikdkennedy/7-rules-for-creating-gorgeous-ui-part-1-559d4e805cda)
 
 ## Security and Data Science
 

@@ -1,1 +1,0 @@
-<img src="http://barricade.io/assets/images/logo_text_grey.png" style="width: 150px; height: 100.4px;" />

@@ -8,6 +8,6 @@ The goal is to get us to talk to each other about new topics and generally pract
 
 ## Presentation Guidelines
 
-**Time**: 5 minutes maximum. It can be less, it can be more if you want.
-**Goal**: Present about something you read or came across in the past month. The most important part is to present your point of view one why ***you*** think it's interesting.
-**Slides Theme**: https://drive.google.com/open?id=0BzRzL2dHChKNQ3N1MGRkZ0hRR1E&authuser=0
+* **Time**: 5 minutes maximum. It can be less, it can be more if you want.
+* **Goal**: Present about something you read or came across in the past month. The most important part is to present your point of view one why ***you*** think it's interesting.
+* **Slides Theme**: https://drive.google.com/open?id=0BzRzL2dHChKNQ3N1MGRkZ0hRR1E&authuser=0

@@ -53,6 +53,7 @@ We measure, we analyse, we discuss, and we act.
 
 - [Suricata and 10GBPS](https://home.regit.org/2012/07/suricata-to-10gbps-and-beyond/) network capturing
 - [PF_RING: High-speed packet capture, filtering and analysis](http://www.ntop.org/products/pf_ring/)
+- [Linus Torvalds on network scaling](https://github.com/torvalds/linux/blob/master/Documentation/networking/scaling.txt)
 
 ## The SaaS Business
 

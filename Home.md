@@ -60,3 +60,7 @@ We measure, we analyse, we discuss, and we act.
 - [Boosting MRR: Annual vs Monthly Subscriptions in your SaaS pricing Strategy](http://www.priceintelligently.com/blog/bid/194370/Boosting-MRR-Annual-Vs-Monthly-Subscriptions-in-Your-SaaS-Pricing-Strategy)
 - [Pricing SaaS Without Complexity: The First Steps to Simplifying Your Pricing Strategy](http://www.priceintelligently.com/blog/bid/184924/Pricing-SaaS-Without-Complexity-The-First-Steps-to-Simplifying-Your-Pricing-Strategy)
 - [Price Optimization Models](http://www.bain.com/publications/articles/management-tools-price-optimization-models.aspx)
+
+## Culture
+
+- Culture at Spotify [part one](http://vimeo.com/85490944) and [part deux](http://vimeo.com/94950270)

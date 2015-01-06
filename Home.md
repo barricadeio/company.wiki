@@ -61,6 +61,22 @@ We measure, we analyse, we discuss, and we act.
 - [Pricing SaaS Without Complexity: The First Steps to Simplifying Your Pricing Strategy](http://www.priceintelligently.com/blog/bid/184924/Pricing-SaaS-Without-Complexity-The-First-Steps-to-Simplifying-Your-Pricing-Strategy)
 - [Price Optimization Models](http://www.bain.com/publications/articles/management-tools-price-optimization-models.aspx)
 
+## Growth Hacks
+- [SaaS Marketing: 21 Growth Hacks to Test Today](http://www.100daysofgrowth.com/)
+- [How 23 & Mobile Startups Got Their First Users](http://autosend.io/blog/how-to-get-first-users/)
+- [How to Quickly Convert Trial Users Into Paying Customers](http://pbli.sh/iJwG)
+- [4 Must-Have Email Growth Hacks You Aren't Using](http://growthhackingpro.com/4-must-email-growth-hacks-arent-using/)
+- [81+ Resources on Validation, Growth, Customer Retention, and Scaling a Startup](http://sujanpatel.com/marketing/startup-resources/)
+- [The Cold Email Template that Got 16 New B2B Customers - Salesfolk](http://salesfolk.com/cold-email-template-got-16-new-b2b-customers/)
+
+Other typical tricks are:
+
+- Free Tools
+- Powered By
+- Try before you buy (David: This is questionable)
+- Cold email outreach (traditional)
+- Focus on the developers and devops.
+
 ## Culture
 
 - Culture at Spotify [part one](http://vimeo.com/85490944) and [part deux](http://vimeo.com/94950270)

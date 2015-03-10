@@ -10,15 +10,19 @@ Well you've made it this far! Here you can find a bunch of things related to our
 
 We strive to make our customers delighted with our product and this is achieved by our thoroughness,  attention to detail and not arrogance. 
 
-Every time we simplify a part of our infrastructure and remove complex solutions, we have a sunsetting-party. 
+Every time we simplify any part of our company's operations and remove complex solutions, we celebrate. 
 
-We are accountable to one another and discuss about issues as they arise. We do not let issues stew and sit until they become unmanageable. 
+We are **accountable** to one another and discuss about issues *as they arise*. We do not let issues stew and sit until they become unmanageable. 
 
-We give our opinions based on facts. Constructively arguing is strongly encouraged.
+We give our opinions based on **facts**. Constructively arguing is strongly encouraged.
 
-We help and encourage each other. 
+We help and **encourage** each other. 
 
 We measure, we analyse, we discuss, and we act.
+
+### The Customer's Journey
+
+Every feature, every service discussion begins from the customer's perspective. How does it solve their problems, how does it keep them more secure.
 
 ## UX and UI
 

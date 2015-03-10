@@ -6,6 +6,10 @@ Well you've made it this far! Here you can find a bunch of things related to our
 
 ***Our mission is to democratise security through simplicity.***
 
+## TMIT
+
+Everyone should know, at all times, what our [most important thing is](https://github.com/barricadeio/company/wiki/The-Most-Important-Thing). It changes often, every week almost. 
+
 ## Philosophy
 
 We strive to make our customers delighted with our product and this is achieved by our thoroughness,  attention to detail and not arrogance. 

@@ -6,7 +6,7 @@ Well you've made it this far! Here you can find a bunch of things related to our
 
 ***Our mission is to democratise security through simplicity.***
 
-## TMIT
+## The Most Important Thing
 
 Everyone should know, at all times, what our [most important thing is](https://github.com/barricadeio/company/wiki/The-Most-Important-Thing). It changes often, every week almost. 
 

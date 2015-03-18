@@ -77,6 +77,7 @@ Every feature, every service discussion begins from the customer's perspective. 
 - [4 Must-Have Email Growth Hacks You Aren't Using](http://growthhackingpro.com/4-must-email-growth-hacks-arent-using/)
 - [81+ Resources on Validation, Growth, Customer Retention, and Scaling a Startup](http://sujanpatel.com/marketing/startup-resources/)
 - [The Cold Email Template that Got 16 New B2B Customers - Salesfolk](http://salesfolk.com/cold-email-template-got-16-new-b2b-customers/)
+- [From 0 to $1B - Slack's Founder Shares Their Epic Launch Strategy](http://firstround.com/review/From-0-to-1B-Slacks-Founder-Shares-Their-Epic-Launch-Strategy/)
 
 Other typical tricks are:
 

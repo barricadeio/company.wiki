@@ -37,6 +37,9 @@ Every feature, every service discussion begins from the customer's perspective. 
 - [How to choose the right UX metrics for your product](https://www.gv.com/lib/how-to-choose-the-right-ux-metrics-for-your-product)
 - [7 Rules for creating gorgeous UI] (https://medium.com/@erikdkennedy/7-rules-for-creating-gorgeous-ui-part-1-559d4e805cda)
 
+## Design
+
+- [Dieter Rams 10 Principles of “Good Design] (http://www.archdaily.com/198583/dieter-rams-10-principles-of-%E2%80%9Cgood-design%E2%80%9D/)
 ## Security and Data Science
 
 - [A modern guide to getting started with Data Science and Python](http://twiecki.github.io/blog/2014/11/18/python-for-data-science/)

@@ -24,6 +24,8 @@ We help and **encourage** each other.
 
 We measure, we analyse, we discuss, and we act.
 
+We Ship.
+
 ### The Customer's Journey
 
 Every feature, every service discussion begins from the customer's perspective. How does it solve their problems, how does it keep them more secure.

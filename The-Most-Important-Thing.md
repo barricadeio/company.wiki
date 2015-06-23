@@ -1,1 +1,1 @@
-# Aligned for June
+# 2 hour response time to customer queries.

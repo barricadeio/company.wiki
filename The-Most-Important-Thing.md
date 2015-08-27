@@ -1,1 +1,1 @@
-# 2 hour response time to customer queries.
+# Define a much simpler pricing model. Bandwidth is unintuitive.
